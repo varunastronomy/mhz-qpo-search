@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Written permission is required before reuse; approved use must cite this software."
+title: "mHz QPO Search"
+type: software
+authors:
+  - family-names: "Varun"
+    given-names: "M."
+    affiliation: "CHRIST (Deemed to be University), Bengaluru, India"
+repository-code: "https://github.com/varunastronomy/mhz-qpo-search"
+abstract: "Lomb–Scargle and energy-resolved searches for candidate millihertz quasi-periodic oscillations."
+version: 1.0.0
+date-released: 2026-09-27
