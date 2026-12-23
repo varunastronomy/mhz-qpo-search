@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="mHz QPO Search cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="mHz QPO Search · Explore energy-resolved millihertz signals with Lomb–Scargle periodograms.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # mHz QPO Search
+
+[mHz QPO Search cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/mhz-qpo-search/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/mhz-qpo-search/actions/workflows/quality-checks.yml)
 
